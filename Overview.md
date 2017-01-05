@@ -1,3 +1,3 @@
-# Plugin Development Guide Overview
+# Overview
 
 TODO: Kuriimu architecture description and layout.
