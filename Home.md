@@ -4,9 +4,9 @@ Kuriimu is a general purpose game translation toolkit for authors of fan transla
 
 ### Backstory
 
-For the longest time, I noticed that fan translation teams around games always formed as closely knit groups, wrote custom tools that were and still are (mostly) never released, finish the translation, release it, and then disband or slowly fall apart.
+For the longest time, I noticed that fan translation teams around games always formed as closely knit groups. They wrote custom tools that were and still are (mostly) never released, finished their translation, released it, and then often disbanded or slowly fell apart.
 
-When I created [Fan Translator's Inc.](https://discord.gg/3nYQ9aG) the goal was to promote a more open fan translation community. A way to bring game translators together similar to anime fan-subbing groups. So that teams stay together and after completing a game, move onto another one.
+When I created [Fan Translator's Inc.](https://discord.gg/3nYQ9aG) alongside [Will The Lion](http://gbatemp.net/members/willthelion.350090/) the goal was to promote a more open fan translation community. A way to bring game translators together similar to anime fan-subbing groups. The intention is have teams stay together after completing a game and then move onto another one.
 
 For that goal, I created Kuriimu as the one stop translation tool that could just handle it all. Individual teams would just need to write an open source plugin for the specific game format they're dealing with and then start translating!
 
