@@ -12,3 +12,6 @@ The extension select menu is displayed when you click Extensions. This menu load
 
 ### Director
 Director is a small pointer utility I wrote to assist myself in finding pointers in binary files. Now that I'm writing this, it really should just be an extension plugin.
+
+## KuriimuContract.dll
+KuriimuContract.dll is the interface library that allows Kuriimu.exe to communicate with the various plugins. It also sports a few convenient tools that both the Editor and plugins can leverage.
