@@ -1,4 +1,4 @@
-* [[Home|Home]]
+## [[Home|Home]]
 
 ### Fan Translator's Inc.
 * About
