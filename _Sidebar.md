@@ -7,4 +7,5 @@
 * [[Overview|Overview]]
 * [[Plugin Types|Plugin-Types]]
  * [[IFileAdapter]]
- * [[IFileAdapter]]
+ * [[IGameHandler]]
+ * [[IExtension]]
