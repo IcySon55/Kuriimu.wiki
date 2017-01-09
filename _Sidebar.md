@@ -5,4 +5,4 @@
 
 ### Plugin Development Guide
 * [[Overview|Overview]]
-* Plugin Types
+* [[Plugin Types|Plugin-Types]]
