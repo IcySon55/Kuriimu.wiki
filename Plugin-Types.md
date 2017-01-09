@@ -1,0 +1,5 @@
+### IFileAdapter
+
+### IGameHandler
+
+### IExtension
