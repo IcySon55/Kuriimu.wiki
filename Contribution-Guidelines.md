@@ -1,9 +1,9 @@
-In an attempt to keep the project read-able for the majority of contributors, here are some guidelines to follow:
+In an attempt to keep the project readable for the majority of contributors, here are some guidelines to follow:
 
 ### Code
 1. Avoid the use of __LINQ__ wherever possible excepting small things like:
  * public string Name => "KUP";
-2. If you _must_ use __LINQ__, write it using method syntax only; Breaking it into multiple lines if necessary.
+2. If you _must_ use __LINQ__, write it using method syntax only; Breaking it into multiple lines to improve readability.
 3. Avoid the use of __var__ wherever possible excepting __LINQ__ queries that return anonymous types.
 4. On that note, avoid the use of anonymous types wherever possible.
 
