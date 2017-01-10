@@ -10,6 +10,6 @@ In an attempt to keep the project read-able for the majority of contributors, he
 ### Style
 * Visual Studio 2015 Settings
  * Text Editor > All Languages > Tabs is set to __Keep Tabs__ and display them as __3 Spaces__. 
- * Text Editor > C# > Advanced > Place 'System' directives first when sorting usings is checked.
+ * Text Editor > C# > Advanced > __Place 'System' directives first when sorting usings__ is checked.
 
 Likely more to come as contributions increase.
