@@ -8,6 +8,8 @@ In an attempt to keep the project read-able for the majority of contributors, he
 4. On that note, avoid the use of anonymous types wherever possible.
 
 ### Style
-* I have Visual Studio 2015 set to __Keep Tabs__ and display them as __3 Spaces__. 
+* Visual Studio 2015 Settings
+ * Text Editor > All Languages > Tabs is set to __Keep Tabs__ and display them as __3 Spaces__. 
+ * Text Editor > C# > Advanced > Place 'System' directives first when sorting usings is checked.
 
 Likely more to come as contributions increase.
