@@ -1,4 +1,3 @@
-# Kuriimu Contribution Guidelines
 In an attempt to keep the project read-able for the majority of contributors, here are some guidelines to follow:
 
 1. Avoid the use of __LINQ__ wherever possible excepting small things like:
