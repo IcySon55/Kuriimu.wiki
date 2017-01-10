@@ -4,7 +4,7 @@
 * Discord
 
 ### Contributing to Kuriimu
-* [[Guidelines]]
+* [[Contribution Guidelines]]
 
 ### Plugin Development Guide
 * [[Overview]]
