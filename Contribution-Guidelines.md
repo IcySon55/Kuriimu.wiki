@@ -6,6 +6,7 @@ In an attempt to keep the project readable for the majority of contributors, her
 2. If you _must_ use __LINQ__, write it using method syntax only; Breaking it into multiple lines to improve readability.
 3. Avoid the use of __var__ wherever possible excepting __LINQ__ queries that return anonymous types.
 4. On that note, avoid the use of anonymous types wherever possible.
+5. Avoid the use of __yield__, __as__, and __is__. T_T
 
 ### Style
 * Visual Studio 2015 Settings
