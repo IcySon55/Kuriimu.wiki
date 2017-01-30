@@ -1,5 +1,5 @@
 ## [[Home]]
-### Fan Translator's Inc.
+### Fan Translators Inc.
 * About
 * Discord
 
