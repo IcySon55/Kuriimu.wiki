@@ -9,7 +9,8 @@ In an attempt to keep the project readable for the majority of contributors, her
 
 ### Style
 * Visual Studio 2015 Settings
- * Text Editor > All Languages > Tabs is set to __Keep Tabs__ and display them as __3 or 4 Spaces__. 
- * Text Editor > C# > Advanced > __Place 'System' directives first when sorting usings__ is checked.
+ * Tools > Options > Text Editor > All Languages > Tabs is set to __Keep Tabs__ and display them as __3 or 4 Spaces__. 
+ * Tools > Options > Text Editor > C# > Advanced > __Place 'System' directives first when sorting usings__ is checked.
+* To avoid mixing tabs and spaces I also have the following extension installed: [Productivity Power Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioProductTeam.ProductivityPowerTools2015)
 
 Likely more to come as contributions increase.
