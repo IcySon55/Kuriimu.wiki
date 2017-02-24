@@ -14,4 +14,4 @@
  * [[IExtension]]
 
 ### Creating A Patch
-* [[Setup]]
+* [[Patch Layout]]
