@@ -1,9 +1,9 @@
-The FTI patcher will be structured in the following form:
+### FTI Patcher Details
 
-FTI_Patcher.exe - The patching executable that performs patching operations.
-patch.dat - This is a GZip archive and will contain everything the patcher needs to do its job.
+* FTI_Patcher.exe - The patching executable that performs patching operations.
+* Patch.dat - This is a GZip archive and will contain everything the patcher needs to do its job.
 
-patch.dat will contain the following structure:
+#### Patch.dat Structure:
 ```
 /
 +--meta/
