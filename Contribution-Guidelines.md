@@ -1,11 +1,9 @@
 In an attempt to keep the project readable for the majority of contributors, here are some guidelines to follow:
 
 ### Code
-1. Avoid the use of __LINQ__ wherever possible excepting small things like:
- * public string Name => "KUP";
-2. If you _must_ use __LINQ__, write it using method syntax only; Breaking it into multiple lines to improve readability.
-3. Avoid the use of anonymous types wherever possible.
-5. Avoid the use of __yield__. T_T
+1. When using __LINQ__, write it using method syntax only; Breaking it into multiple lines to improve readability.
+2. Avoid the use of anonymous types wherever possible.
+3. Avoid the use of __yield__.
 
 ### Style
 * Visual Studio 2015 Settings
