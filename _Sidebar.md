@@ -6,6 +6,11 @@
 ### Contributing to Kuriimu
 * [[Contribution Guidelines]]
 
+### Plugins
+* [[Text]]
+* [[Image]]
+* [[Archive]]
+
 ### Plugin Development Guide
 * [[Overview]]
 * [[Plugin Types]]
