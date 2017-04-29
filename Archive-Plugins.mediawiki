@@ -1,0 +1,5 @@
+{|
+!Plugin||Type||Extension(s)||First Game Supported
+|-
+|archive_umsbt||N/A||\*.umsbt||Animal Crossing New Leaf (3DS)
+|}
