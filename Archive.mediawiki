@@ -1,6 +1,8 @@
 ==Archive Plugins==
-{| class="wikitable" style="text-align: center; color: green;"
+{|
 !Plugin!!Type!!Extension(s)!!New!!Open!!Save!!Modify!!First Game Supported
 |-
-|archive_umsbt||Magicless||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
+|archive_umsbt||N/A||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
+|-
+|archive_dpk||DPK4||.dpk!!&#x2717;!!&#x2717;!!&#x2717;!!&#x2717;||Project Earth (PC)
 |}
