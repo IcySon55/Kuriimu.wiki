@@ -1,6 +1,6 @@
 ==Archive Plugins==
-{|
-!Plugin||Type||Extension(s)||First Game Supported
+{| class="wikitable" style="text-align: center; color: green;"
+!Plugin!!Type!!Extension(s)!!New!!Open!!Save!!Modify!!First Game Supported
 |-
-|archive_umsbt||Magicless||.umsbt||Animal Crossing New Leaf (3DS)
+|archive_umsbt||Magicless||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
 |}
