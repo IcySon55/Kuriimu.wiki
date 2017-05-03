@@ -1,14 +1,14 @@
 ==Archive Plugins==
 {|
-!Plugin!!Type!!Ext!!New!!Open!!Save!!Extract!!Modify!!First Game Supported
+!Plugin!!Type!!Ext!!New!!Open!!Save!!Extract!!Game Support
 |-
-|archive_999||N/A||.bin!!&#x2717;!!&#x2713;!!&#x2717;!!&#x2713;!!&#x2717;||The Nonary Games (PC)
+|archive_999||bin.||.bin!!&#x2717;!!&#x2713;!!&#x2717;!!&#x2713;||The Nonary Games (PC)
 |-
-|archive_afs||AFS||.afs<br>.bin!!&#x2717;!!&#x2713;!!&#x2717;!!&#x2713;!!&#x2717;||?
+|archive_afs||AFS||.afs<br>.bin!!&#x2717;!!&#x2713;!!&#x2717;!!&#x2713;||Infinity (Series)
 |-
-|archive_cgrp||CGRP||.bcgrp!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;!!&#x2713;||N/A
+|archive_cgrp||CGRP||.bcgrp!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||
 |-
-|archive_umsbt||N/A||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
+|archive_umsbt||N/A||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
 |-
-|archive_dpk||DPK4||.dpk!!&#x2717;!!&#x2717;!!&#x2717;!!&#x2717;!!&#x2717;||Project Earth (PC)
+|archive_dpk||DPK4||.dpk!!&#x2717;!!&#x2717;!!&#x2717;!!&#x2717;||Project Earth (PC)
 |}
