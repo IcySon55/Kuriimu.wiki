@@ -8,6 +8,12 @@
 |-
 |archive_cgrp||CGRP||.bcgrp!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||
 |-
+|archive_ctpk||CTPK||.ctpk!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||MapleStory 3DS
+|-
+|archive_cwar||CWAR||.bcwar!!&#x2717;!!&#x2713;!!&#x2717;!!&#x2713;||
+|-
+|archive_darc||darc||.arc!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Rocket Slime 3DS
+|-
 |archive_umsbt||N/A||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
 |-
 |archive_dpk||DPK4||.dpk!!&#x2717;!!&#x2717;!!&#x2717;!!&#x2717;||Project Earth (PC)
