@@ -1,6 +1,6 @@
 ==Archive Plugins==
 {|
-!Plugin!!Type!!Ext!!New!!Open!!Save!!Extract!!Game Support
+!Plugin!!Type!!Ext!!New!!Open!!Save!!Extract!!Platform!!Game Support
 |-
 |archive_999||bin.||.bin!!&#x2717;!!&#x2713;!!&#x2717;!!&#x2713;||The Nonary Games (PC)
 |-
@@ -14,7 +14,7 @@
 |-
 |archive_darc||darc||.arc!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Rocket Slime 3DS
 |-
-|archive_umsbt||N/A||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
-|-
 |archive_dpk||DPK4||.dpk!!&#x2717;!!&#x2717;!!&#x2717;!!&#x2717;||Project Earth (PC)
+|-
+|archive_umsbt||N/A||.umsbt!!&#x2717;!!&#x2713;!!&#x2713;!!&#x2713;||Animal Crossing New Leaf (3DS)
 |}
