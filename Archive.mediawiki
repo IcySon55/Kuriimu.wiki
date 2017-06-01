@@ -1,6 +1,6 @@
 ==Archive Plugins==
 {|
-!Plugin!!Type!!Ext!!New!!Open!!Save!!Extract!!Platform!!Game Support
+!Plugin!!Type!!Ext!!New!!Open!!Save!!Extract!!Game Support
 |-
 |archive_999||bin.||.bin!!&#x2717;!!&#x2713;!!&#x2717;!!&#x2713;||The Nonary Games (PC)
 |-
