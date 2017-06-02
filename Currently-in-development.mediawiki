@@ -8,6 +8,8 @@
 |-
 |3DSFS||3DS||Every game||onepiecefreak
 |-
+|STM||3DS||Shin Megami Tensei IV||IcySon55
+|-
 |MtV||PS2||Super Robot Wars Z||IcySon55
 |-
 |bin.||PC||The Nonary Games||onepiecefreak<br>Neobeo
@@ -42,5 +44,9 @@
 |Image||JTEX||3DS||Medarot Girls Mission||onepiecefreak
 |-
 |Image||TIM2||PS2||Super Robot Wars Z||onepiecefreak<br>IcySon55
+|-
+|Image||CGFX||3DS||Various games||onepiecefreak<br>IcySon55
+|-
+|Image||BCH||3DS||Various games||onepiecefreak
 |-
 |}
