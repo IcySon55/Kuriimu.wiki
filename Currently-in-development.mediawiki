@@ -50,3 +50,15 @@
 |BCH||3DS||Various games||onepiecefreak
 |-
 |}
+
+==Text==
+{|
+!Name!!Platform!!Game!!Develeoper
+|-
+|BTXT||3DS||???||onepiecefreak
+|-
+|MBM||3DS||Atlus games||onepiecefreak
+|-
+|cfg.bin||3DS||Level5 games||onepiecefreak<br>Neobeo
+|-
+|}
