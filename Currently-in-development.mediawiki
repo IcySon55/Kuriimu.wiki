@@ -60,7 +60,7 @@
 {|
 !Name!!Platform!!Game!!Develeoper
 |-
-|BTXT||3DS||???||onepiecefreak
+|BTXT||3DS||???||IcySon55
 |-
 |MBM||3DS||Atlus games||onepiecefreak
 |-
