@@ -1,5 +1,4 @@
-==Currently in development==
-# Archives
+==Archives==
 {|
 !Name!!Platform!!Game!!Develeoper
 |-
@@ -26,7 +25,7 @@
 |NDSFS||DS||Every game||onepiecefreak
 |}
 
-# Images
+==Images==
 {|
 !Name!!Platform!!Game!!Develeoper
 |-
