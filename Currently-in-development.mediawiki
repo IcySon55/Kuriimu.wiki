@@ -31,22 +31,22 @@
 {|
 !Name!!Platform!!Game!!Develeoper
 |-
-|Image||TM2||PC||Infinity Series||onepiecefreak
+|TM2||PC||Infinity Series||onepiecefreak
 |-
-|Image||TEX||3DS||Various games||onepiecefreak
+|TEX||3DS||Various games||onepiecefreak
 |-
-|Image||ICN||3DS||Various games||onepiecefreak
+|ICN||3DS||Various games||onepiecefreak
 |-
-|Image||CLYT||3DS||Various games||onepiecefreak
+|CLYT||3DS||Various games||onepiecefreak
 |-
-|Image||CTXB||3DS||Various games||onepiecefreak
+|CTXB||3DS||Various games||onepiecefreak
 |-
-|Image||JTEX||3DS||Medarot Girls Mission||onepiecefreak
+|JTEX||3DS||Medarot Girls Mission||onepiecefreak
 |-
-|Image||TIM2||PS2||Super Robot Wars Z||onepiecefreak<br>IcySon55
+|TIM2||PS2||Super Robot Wars Z||onepiecefreak<br>IcySon55
 |-
-|Image||CGFX||3DS||Various games||onepiecefreak<br>IcySon55
+|CGFX||3DS||Various games||onepiecefreak<br>IcySon55
 |-
-|Image||BCH||3DS||Various games||onepiecefreak
+|BCH||3DS||Various games||onepiecefreak
 |-
 |}
