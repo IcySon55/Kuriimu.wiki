@@ -25,6 +25,11 @@
 |CWAR||3DS||Various games||onepiecefreak
 |-
 |NDSFS||DS||Every game||onepiecefreak
+|-
+|BG4||???||???||onepiecefreak<br>IcySon55
+|-
+|CPK||Various||CriWare games||onepiecefreak
+|-
 |}
 
 ==Images==
@@ -60,5 +65,11 @@
 |MBM||3DS||Atlus games||onepiecefreak
 |-
 |cfg.bin||3DS||Level5 games||onepiecefreak<br>Neobeo
+|-
+|BINJ||3DS||???||onepiecefreak<br>IcySon55
+|-
+|GMSG||3DS||Zelda 3D games||onepiecefreak
+|-
+|QM||3DS||Zelda 3D games||onepiecefreak
 |-
 |}
