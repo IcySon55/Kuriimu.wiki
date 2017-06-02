@@ -6,6 +6,9 @@
 ### Contributing to Kuriimu
 * [[Contribution Guidelines]]
 
+### Currently developing
+* [[Currently in development]]
+
 ### Plugins
 * [[Text]]
 * [[Image]]
