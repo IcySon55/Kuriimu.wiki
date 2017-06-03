@@ -2,6 +2,8 @@
 {|
 !Name!!Platform!!Game!!Develeoper
 |-
+|DDT/IMG||PS2||Shin Megami games||IcySon55
+|-
 |IRARC||3DS||Azure Striker Gunvolt||onepiecefreak
 |-
 |PKB/PKH||DS/3DS||Inazuma Eleven||onepiecefreak
@@ -61,8 +63,6 @@
 !Name!!Platform!!Game!!Develeoper
 |-
 |BTXT||3DS||???||IcySon55
-|-
-|MBM||3DS||Atlus games||onepiecefreak
 |-
 |cfg.bin||3DS||Level5 games||onepiecefreak<br>Neobeo
 |-
