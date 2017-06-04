@@ -42,8 +42,6 @@
 |-
 |TEX||3DS||Various games||onepiecefreak
 |-
-|ICN||3DS||Various games||onepiecefreak
-|-
 |CLYT||3DS||Various games||onepiecefreak
 |-
 |JTEX||3DS||Medarot Girls Mission||onepiecefreak
