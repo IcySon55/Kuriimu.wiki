@@ -32,6 +32,8 @@
 |-
 |CPK||Various||CriWare games||onepiecefreak
 |-
+|XBIN||3DS||Kirby Triple Deluxe||onepiecefreak
+|-
 |}
 
 ==Images==
