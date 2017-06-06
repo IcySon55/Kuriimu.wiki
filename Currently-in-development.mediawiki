@@ -34,7 +34,7 @@
 |-
 |XBIN||3DS||Kirby Triple Deluxe||onepiecefreak
 |-
-|GARC||3DS||Pokemon||onepiecefreak
+|RASI||3DS||Codename S.T.E.A.M.||onepiecefreak
 |-
 |}
 
