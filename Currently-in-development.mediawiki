@@ -58,6 +58,8 @@
 |-
 |ITX||NDS/3DS||Inazuma Eleven||onepiecefreak
 |-
+|MT Tex||3DS||MT Framwork games (CAPCOM)||IcySon55
+|-
 |}
 
 ==Text==
