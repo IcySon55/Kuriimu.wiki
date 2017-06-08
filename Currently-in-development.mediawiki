@@ -2,8 +2,6 @@
 {|
 !Name!!Platform!!Game!!Develeoper
 |-
-|DDT/IMG||PS2||Shin Megami Tensei Series||IcySon55
-|-
 |IRARC||3DS||Azure Striker Gunvolt||onepiecefreak
 |-
 |PKB/PKH||DS/3DS||Inazuma Eleven||onepiecefreak
