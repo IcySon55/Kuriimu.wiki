@@ -73,9 +73,9 @@ If you find a format listed in here but isn't opened properly, send us sample fi
 {|
 !Name!!Platform!!Example Game!!Developer
 |-
-|BCH||3DS|Various Games||onepiecefreak
+|BCH||3DS||Various Games||onepiecefreak
 |-
-|BXLIM||3DS|Various Games||IcySon55
+|BXLIM||3DS||Various Games||IcySon55
 |-
 |CTPK||3DS||Bravely Default||onepiecefreak
 |-
