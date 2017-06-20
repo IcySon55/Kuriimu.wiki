@@ -6,13 +6,11 @@
 ### Contributing to Kuriimu
 * [[Contribution Guidelines]]
 
-### Format development
+### Plugins
 * [[Currently in development]]
 * [[Completed]]
 
-### Plugins
-* [[Text]]
-* [[Image]]
+### Plugins (old)
 * [[Archive]]
 
 ### Plugin Development Guide
