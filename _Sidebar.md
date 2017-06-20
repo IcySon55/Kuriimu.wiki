@@ -8,7 +8,7 @@
 
 ### Format development
 * [[Currently in development]]
-* [[Finished]]
+* [[Completed]]
 
 ### Plugins
 * [[Text]]
