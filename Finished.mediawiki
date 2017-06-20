@@ -89,7 +89,7 @@ If you find a format listed in here but isn't opened properly, send us sample fi
 |-
 |STEX||3DS||Etrian Odyssey||onepiecefreak
 |-
-|TEX||3DS||Capcom Games (MT Framework)||onepiecefreak
+|TEX||3DS||Capcom Games (MT Framework)||dasding
 |-
 |TMX||3DS||Etrian Odyssey||onepiecefreak
 |-
