@@ -66,3 +66,45 @@ If you find a format listed in here but isn't opened properly, send us sample fi
 |ZAR||3DS||Zelda 3D||onepiecefreak
 |-
 |}
+
+==Images==
+{|
+!Name!!Platform!!Example Game!!Developer
+|-
+|BCH||3DS|Various Games||onepiecefreak
+|-
+|BXLIM||3DS|Various Games||IcySon55
+|-
+|CTPK||3DS||Bravely Default||onepiecefreak
+|-
+|CTXB||3DS||Zelda 3D||onepiecefreak
+|-
+|F3XT||3DS||???||???
+|-
+|JTEX (Raw)||3DS||???||onepiecefreak
+|-
+|SMDH||3DS||Various Games||onepiecefreak
+|-
+|STEX||3DS||Etrian Odyssey||onepiecefreak
+|-
+|TEX||3DS||Capcom Games (MT Framework)||onepiecefreak
+|-
+|TMX||3DS||Etrian Odyssey||onepiecefreak
+|-
+|XI||3DS||Level 5 Games||onepiecefreak
+|-
+|}
+
+==Fonts==
+{|
+!Name!!Platform!!Example Game!!Developer
+|-
+|BCFNX||3DS||Various Games||onepiecefreak<br>IcySon55<br>Neobeo
+|-
+|GZF||3DS||Zelda 3D||onepiecefreak
+|-
+|QBF||3DS||Zelda 3D||onepiecefreak
+|-
+|XF||3DS||Level 5 Games||onepiecefreak
+|-
+|}
