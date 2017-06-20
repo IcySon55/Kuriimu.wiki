@@ -110,3 +110,33 @@ If you find a format listed in here but isn't opened properly, send us sample fi
 |XF||3DS||Level 5 Games||onepiecefreak
 |-
 |}
+
+==Text==
+{|
+!Name!!Platform!!Example Game!!Developer
+|-
+|BMD||3DS||Rocket Slime||IcySon55
+|-
+|GMM||DS||Maple Story||onepiecefreak
+|-
+|GMML||3DS||Maple Story||???
+|-
+|GMSG||3DS||Zelda 3D||onepiecefreak
+|-
+|JMSG||3DS||???||???
+|-
+|MBM||3DS||Etrian Odyssey||onepiecefreak
+|-
+|MDT||3DS||Theatrhythm||onepiecefreak
+|-
+|MSBT||3DS||Various Games||IcySon55
+|-
+|MapName||PS2||Super Robot Taisen Z||IcySon55
+|-
+|SRVC||PS2||Super Robot Taisen Z||IcySon55
+|-
+|TD3||3DS||???||IcySon55
+|-
+|TDT||3DS||Theatrhythm||IcySon55
+|-
+|}
