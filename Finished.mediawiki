@@ -137,6 +137,6 @@ If you find a format listed in here but isn't opened properly, send us sample fi
 |-
 |TD3||3DS||???||IcySon55
 |-
-|TDT||3DS||Theatrhythm||IcySon55
+|TDT||3DS||Theatrhythm||onepiecefreak
 |-
 |}
