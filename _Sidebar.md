@@ -18,9 +18,6 @@
 ### Plugin Development Guide
 * [[Overview]]
 * [[Plugin Types]]
- * [[IFileAdapter]]
- * [[IGameHandler]]
- * [[IExtension]]
 
 ### Creating A Patch
 * [[Patch Layout]]
