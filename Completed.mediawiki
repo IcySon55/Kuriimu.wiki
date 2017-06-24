@@ -115,7 +115,7 @@ If you find a format listed in here but isn't opened properly, send us sample fi
 {|
 !Name!!Platform!!Example Game!!Developer
 |-
-|ARR/NAM||DS||MetalMax 3||Icyson55
+|ARR/NAM||DS||Metal Max 3||Icyson55
 |-
 |BMD||3DS||Rocket Slime||IcySon55
 |-
