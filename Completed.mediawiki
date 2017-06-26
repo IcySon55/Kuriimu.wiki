@@ -131,7 +131,7 @@ If you find a format listed in here but isn't opened properly, send us sample fi
 |-
 |MDT||3DS||Theatrhythm||onepiecefreak
 |-
-|MSBT||3DS||Various Games||IcySon55
+|MSBT||Various||Various Games||IcySon55
 |-
 |MapName||PS2||Super Robot Taisen Z||IcySon55
 |-
