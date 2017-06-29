@@ -60,6 +60,8 @@
 |-
 |ITX||NDS/3DS||Inazuma Eleven||onepiecefreak
 |-
+|TEX||NDS||Metal Max 3||IcySon55<br>onepiecefreak
+|-
 |}
 
 ==Text==
