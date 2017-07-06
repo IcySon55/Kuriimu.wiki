@@ -1,6 +1,6 @@
 ## [[Home]]
 ### Fan Translators Inc.
-* About
+* [[About FTI]]
 * Discord
 
 ### Contributing to Kuriimu
