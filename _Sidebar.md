@@ -6,6 +6,9 @@
 ### Contributing to Kuriimu
 * [[Contribution Guidelines]]
 
+### Neobeo's Challenges
+* [[Neobeo's Challenge List]]
+
 ### Plugins
 * [[Currently in development]]
 * [[Completed]]
