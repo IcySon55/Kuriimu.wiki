@@ -1,1 +1,24 @@
-- [ ] Test
+This is a list of all the work only solvable by our beloved and knowledgable Math magician and RE pro Neobeo.
+These challenges aren't solvable by someone else (at least not by the 2 other main devs of this software)
+
+{|
+!Type!!Details!!Game!!
+|-
+|code.bin||various editions||Rocket Slime
+|-
+|RE||Find mapping information||Time Travelers
+|-
+|code.bin||- change line spacing<br>- edit subtitle speed<br>- remove punctutation in subtitles||Time Travelers
+|-
+|RE||scripts||DaCapo 1
+|-
+|RE||scripts||Angelique Retour
+|-
+|RE||TX4I image||Metal Max 3
+|-
+|RE||cpk archive||Time Travelers (and other CriWare games)
+|-
+|RE||enc archive compression||Highschool DxD
+|-
+|RE||VXDS video codec||various old DS games
+|}
