@@ -8,7 +8,7 @@ These challenges aren't solvable by someone else (at least not by the 2 other ma
 |-
 |RE||Find mapping information||Time Travelers
 |-
-|code.bin||- change line spacing<br>- edit subtitle speed<br>- remove punctutation in subtitles||Time Travelers
+|code.bin||change line spacing, edit subtitle speed, remove punctutation in subtitles||Time Travelers
 |-
 |RE||scripts||DaCapo 1
 |-
