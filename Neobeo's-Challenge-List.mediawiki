@@ -2,7 +2,7 @@ This is a list of all the work only solvable by our beloved and knowledgable Mat
 These challenges aren't solvable by someone else (at least not by the 2 other main devs of this software)
 
 {|
-!Type!!Details!!Game!!
+!Type!!Details!!Game
 |-
 |code.bin||various editions||Rocket Slime
 |-
