@@ -6,4 +6,4 @@ In an attempt to keep the project readable for the majority of contributors, her
 
 ### Style
 * Styling is being controlled via .editorconfig which is supported by Visual Studio 2017.
-* We are also using ReSharper to a moderate degree to keep out code clean and concise.
+* We are also using ReSharper to a moderate degree to keep our code clean and concise.
